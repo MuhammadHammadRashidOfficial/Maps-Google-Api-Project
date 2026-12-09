@@ -41,8 +41,8 @@ window.initMap = function () {
     const map = new google.maps.Map(document.getElementById("map"), {
         zoom: 5,
         center: {
-            lat: 31.5204,
-            lng: 74.3587
+            lat: 38.5816,
+            lng: -121.4944
         },
         mapTypeControl: true,
         mapTypeControlOptions: {
