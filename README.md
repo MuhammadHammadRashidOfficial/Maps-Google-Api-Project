@@ -82,10 +82,10 @@ Edit `places.json` and add entries in this format:
 
 ```json
 {
-  "name": "Lahore",
-  "lat": 31.5204,
-  "lng": 74.3587,
-  "description": "My city"
+        "name": "London",
+        "lat": 51.5072,
+        "lng": -0.1276,
+        "description": "Capital of the United Kingdom"
 }
 ```
 
